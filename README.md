@@ -8,8 +8,8 @@ Get the newest files under [Releases](https://github.com/ossie01-ui/recordzang-d
 |---|---|
 | `RecordZang-Setup-1.0.0.exe` | Windows 10 or newer |
 | `RecordZang-1.0.0.dmg` | Mac, macOS 12 or newer |
-| `RecordZang-1.0.2.apk` | Android phones |
-| `RecordZang-1.0.2-older-phones.apk` | Older Android phones, if the other file does not install |
+| `RecordZang-1.2.0.apk` | Android phones |
+| `RecordZang-1.2.0-older-phones.apk` | Older Android phones, if the other file does not install |
 
 **Windows:** if Windows says it protected your PC, choose "More info", then "Run anyway".
 
